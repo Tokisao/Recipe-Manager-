@@ -1,0 +1,26 @@
+=== INVENTORY REPORT ===
+Generated: 2026-05-19 21:20:10.405849
+
+Current Inventory:
+  - eggs: 3 units
+  - milk: 450 milliliters
+  - butter: 80 grams
+  - salt: 9.5 teaspoon
+  - spaghetti: 500 grams
+  - parmesan cheese: 150 grams
+  - pancetta: 200 grams
+  - black pepper: 5 teaspoon
+  - flour: 300 grams
+  - sugar: 50 grams
+  - baking powder: 3 teaspoon
+  - chicken breast: 300 grams
+  - lettuce: 1 head
+  - cucumber: 2 units
+  - tomato: 2 units
+  - olive oil: 200 milliliters
+  - lemon juice: 50 milliliters
+  - onion: 2 units
+  - bell pepper: 1 units
+
+
+Total recipes available: 4
