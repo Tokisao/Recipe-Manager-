@@ -1,0 +1,245 @@
+{
+  "recipe_book": {
+    "pasta carbonara": {
+      "name": "Pasta Carbonara",
+      "ingredients": [
+        {
+          "name": "spaghetti",
+          "quantity": 200,
+          "unit": "grams"
+        },
+        {
+          "name": "eggs",
+          "quantity": 2,
+          "unit": "units"
+        },
+        {
+          "name": "parmesan cheese",
+          "quantity": 50,
+          "unit": "grams"
+        },
+        {
+          "name": "pancetta",
+          "quantity": 100,
+          "unit": "grams"
+        },
+        {
+          "name": "black pepper",
+          "quantity": 1,
+          "unit": "teaspoon"
+        },
+        {
+          "name": "salt",
+          "quantity": 1,
+          "unit": "teaspoon"
+        }
+      ],
+      "instructions": "Boil pasta in salted water. Fry pancetta until crispy. Mix eggs and Parmesan cheese. Combine everything and serve with black pepper.",
+      "prep_time": 20,
+      "created_at": "2024-01-15T10:30:00"
+    },
+    "vegetable omelette": {
+      "name": "Vegetable Omelette",
+      "ingredients": [
+        {
+          "name": "eggs",
+          "quantity": 3,
+          "unit": "units"
+        },
+        {
+          "name": "milk",
+          "quantity": 50,
+          "unit": "milliliters"
+        },
+        {
+          "name": "onion",
+          "quantity": 1,
+          "unit": "units"
+        },
+        {
+          "name": "bell pepper",
+          "quantity": 1,
+          "unit": "units"
+        },
+        {
+          "name": "tomato",
+          "quantity": 1,
+          "unit": "units"
+        },
+        {
+          "name": "salt",
+          "quantity": 0.5,
+          "unit": "teaspoon"
+        },
+        {
+          "name": "butter",
+          "quantity": 20,
+          "unit": "grams"
+        }
+      ],
+      "instructions": "Whisk eggs with milk and salt. Dice vegetables. Melt butter in pan, saut\u0413\u00a9 vegetables. Pour egg mixture and cook until set. Fold and serve.",
+      "prep_time": 15,
+      "created_at": "2024-01-20T14:20:00"
+    },
+    "chicken salad": {
+      "name": "Chicken Salad",
+      "ingredients": [
+        {
+          "name": "chicken breast",
+          "quantity": 200,
+          "unit": "grams"
+        },
+        {
+          "name": "lettuce",
+          "quantity": 1,
+          "unit": "head"
+        },
+        {
+          "name": "cucumber",
+          "quantity": 1,
+          "unit": "units"
+        },
+        {
+          "name": "tomato",
+          "quantity": 2,
+          "unit": "units"
+        },
+        {
+          "name": "olive oil",
+          "quantity": 2,
+          "unit": "tablespoons"
+        },
+        {
+          "name": "lemon juice",
+          "quantity": 1,
+          "unit": "tablespoon"
+        },
+        {
+          "name": "salt",
+          "quantity": 0.5,
+          "unit": "teaspoon"
+        }
+      ],
+      "instructions": "Grill chicken and slice. Chop vegetables. Mix olive oil, lemon juice, and salt for dressing. Combine everything and toss.",
+      "prep_time": 25,
+      "created_at": "2024-01-25T09:45:00"
+    },
+    "pancakes": {
+      "name": "Pancakes",
+      "ingredients": [
+        {
+          "name": "flour",
+          "quantity": 150,
+          "unit": "grams"
+        },
+        {
+          "name": "eggs",
+          "quantity": 1,
+          "unit": "units"
+        },
+        {
+          "name": "milk",
+          "quantity": 200,
+          "unit": "milliliters"
+        },
+        {
+          "name": "sugar",
+          "quantity": 2,
+          "unit": "tablespoons"
+        },
+        {
+          "name": "baking powder",
+          "quantity": 1,
+          "unit": "teaspoon"
+        },
+        {
+          "name": "butter",
+          "quantity": 30,
+          "unit": "grams"
+        }
+      ],
+      "instructions": "Mix dry ingredients. Whisk eggs and milk. Combine wet and dry mixtures. Cook on buttered pan until bubbles form. Flip and cook until golden.",
+      "prep_time": 20,
+      "created_at": "2024-02-01T08:15:00"
+    }
+  },
+  "inventory": {
+    "eggs": {
+      "quantity": 3,
+      "unit": "units"
+    },
+    "milk": {
+      "quantity": 450,
+      "unit": "milliliters"
+    },
+    "butter": {
+      "quantity": 80,
+      "unit": "grams"
+    },
+    "salt": {
+      "quantity": 9.5,
+      "unit": "teaspoon"
+    },
+    "spaghetti": {
+      "quantity": 500,
+      "unit": "grams"
+    },
+    "parmesan cheese": {
+      "quantity": 150,
+      "unit": "grams"
+    },
+    "pancetta": {
+      "quantity": 200,
+      "unit": "grams"
+    },
+    "black pepper": {
+      "quantity": 5,
+      "unit": "teaspoon"
+    },
+    "flour": {
+      "quantity": 300,
+      "unit": "grams"
+    },
+    "sugar": {
+      "quantity": 50,
+      "unit": "grams"
+    },
+    "baking powder": {
+      "quantity": 3,
+      "unit": "teaspoon"
+    },
+    "chicken breast": {
+      "quantity": 300,
+      "unit": "grams"
+    },
+    "lettuce": {
+      "quantity": 1,
+      "unit": "head"
+    },
+    "cucumber": {
+      "quantity": 2,
+      "unit": "units"
+    },
+    "tomato": {
+      "quantity": 2,
+      "unit": "units"
+    },
+    "olive oil": {
+      "quantity": 200,
+      "unit": "milliliters"
+    },
+    "lemon juice": {
+      "quantity": 50,
+      "unit": "milliliters"
+    },
+    "onion": {
+      "quantity": 2,
+      "unit": "units"
+    },
+    "bell pepper": {
+      "quantity": 1,
+      "unit": "units"
+    }
+  },
+  "version": "1.0"
+}
